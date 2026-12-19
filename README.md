@@ -1,1 +1,7 @@
-This is a project created as part of my university classes. It is only meant to be a way to improve my skills as a developer and hasn't been created with any commercial purpose in mind. It is a small turn-based RPG with free overworld movement. The assets come mainly from the Unity Asset Store.
+
+**Dreams**
+
+**Description**
+Dreams is a small turn-based RPG game developed in Unity 6 that contains 3 playable characters, 6 enemies, 1 boss, a freely traversable overworld and a number of different attacks, skills and spells. 
+
+Assets mostly come from the Unity Asset Store
